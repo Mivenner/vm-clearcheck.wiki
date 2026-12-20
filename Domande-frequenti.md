@@ -28,10 +28,10 @@ Gli azzeramenti di rete sono proposti solo nel livello Tecnico. Prima dell'inter
 L'app si avvia senza privilegi. Windows chiede il permesso UAC quando serve applicare o annullare modifiche, creare rapporti o importare una licenza.
 
 ## Quale versione devo scaricare?
-Per l'uso normale scarica la [versione Latest](https://github.com/Mivenner/vm-clearcheck/releases/latest), attualmente la **0.5.6**. La **0.6.3** è in pre-release e in riprova su PC vero; non viene distribuita come aggiornamento automatico.
+Per l'uso normale scarica la [versione Latest](https://github.com/Mivenner/vm-clearcheck/releases/latest), attualmente la **0.5.6**. La **0.6.6** è in pre-release e in riprova su PC vero; le 0.6.0–0.6.5 sono superate e non vanno provate; non viene distribuita come aggiornamento automatico.
 
 ## Come contatto il supporto?
 Consulta le FAQ e le indicazioni aggiornate sul [sito](https://mivenner.github.io/vm-clearcheck-sito/). L'indirizzo email di supporto definitivo sarà pubblicato sul sito quando il dominio sarà attivo; finché non è pubblicato, non usare indirizzi trovati altrove. Per una segnalazione tecnica allega, se possibile, il rapporto generato dall'app, dopo aver verificato che non contenga informazioni che non vuoi condividere.
 
 ## Dove segnalo un errore o propongo una funzione?
-Usa le [segnalazioni del repository GitHub](https://github.com/Mivenner/vm-clearcheck/issues), evitando di pubblicare dati personali o rapporti completi non anonimizzati.
+Usa le [segnalazioni del repository GitHub](https://github.com/Mivenner/vm-clearcheck/issues), evitando di pubblicare dati personali o rapporti completi non anonimizzati. Per condividere un rapporto senza dati personali, aprilo prima con l'[Analizzatore rapporti ClearCheck](https://mivenner.github.io/vm-clearcheck-report-analyzer/): lo legge solo nel tuo browser e prepara un riepilogo anonimizzato da incollare nella segnalazione. Non pubblicare il rapporto HTML completo.
